@@ -1,0 +1,7 @@
+services:
+  pulsedesk-login:
+    build: .
+    image: pulsedesk-login:local
+    ports:
+      - "8190:8000"
+    restart: unless-stopped
